@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Атлас 3D — Форма, цвет и материалы</title>
+<link rel="icon" href="mark.png"><link rel="stylesheet" href="style.css">
+<header><div class="wrap bar"><a href="#" class="logo"><img width="46" height="46" src="mark.png" alt="">Атлас 3D</a><nav><a href="#catalog">Разделы</a><a href="#practice">Практикум</a><a href="#sources">Источники</a></nav><a href="#catalog" id="find" aria-label="Поиск"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg></a></div></header>
+<main><div class="wrap hero"><div><div class="label">Форма, цвет и материалы</div><h1>Постобработка<br>3D-моделей</h1><p>Как спроектировать деталь под отделку, убрать следы печати, подготовить поверхность, нанести цвет и отполировать изделие.</p><a class="btn" href="#practice">Начать с практики</a><a class="more" href="#catalog">Все разделы</a></div>
+<figure><img id="knot" width="1240" height="1240" src="gloss.webp" alt="Красно-оранжевый объёмный узел, глянцевый финиш"><figcaption><div class="switch" id="coats"></div></figcaption></figure></div>
+<section id="practice"><div class="wrap"><h2>Практикум</h2><div class="cards">
+<button data-study="form"><div class="art blue"><svg viewBox="0 0 320 180" aria-hidden="true"><g transform="matrix(1 -.25 .55 .7 3 65)"><path fill="#4966ae" d="M15 12H225V150H15Z"/><path fill="#f3f5ff" d="M15 0H225V135H15Z"/><path id="letter" fill-rule="evenodd" d="M55 110 102 20H134L180 110H149L141 92H94L85 110ZM104 71H131L118 42Z" fill="#223983"/><use href="#letter" y="-10" style="filter:brightness(1.95)"/></g></svg></div><small>Проектирование</small>Буква в разрезе</button>
+<button data-study="light"><div class="art sand"><div class="ball"></div></div><small>Свет и тень</small>Куда поставить свет</button>
+<button data-study="finish"><div class="art pink"><img src="satin.webp" alt=""></div><small>Покрытия</small>Как читать блик</button>
+</div></div></section>
+<section class="wrap" id="catalog"><div class="title"><h2>Разделы</h2><input id="query" type="search" placeholder="Поиск по темам" aria-label="Поиск по темам"></div>
+<p>Карта из 18 разделов. Сейчас доступны три упражнения, полные главы выходят постепенно.</p>
+<div id="filters"></div><div id="rows"></div></section>
+<section id="sources"><div class="wrap"><h2>Источники и авторы</h2>
+<p>Все схемы и трёхмерные образцы созданы для «Атласа 3D». Это учебные визуализации. Фотографии и иллюстрации из внешних материалов здесь не воспроизводятся.</p>
+<div id="refs"></div></div></section></main>
+<footer class="wrap">Атлас 3D <a href="#">Наверх</a></footer>
+<dialog id="lesson" aria-labelledby="heading"><form method="dialog"><button aria-label="Закрыть">×</button></form><article></article></dialog>
+<script src="catalog.js"></script><script src="main.js"></script></html>
