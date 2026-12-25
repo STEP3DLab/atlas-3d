@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ru" width="320" height="450" viewBox="0 0 320 450" role="img" aria-labelledby="i01atitle i01adesc" font-family="Arial, sans-serif">
+<title id="i01atitle">А · Выступ</title><desc id="i01adesc">На виде сверху линия сечения проходит поперёк левой стойки буквы «Н» выше перекладины. Выступ составляет одно целое с пластиной. Краска покрывает вершину, обе боковые стенки и плоскость пластины.</desc>
+<defs><pattern id="i01apat" width="9" height="9" patternUnits="userSpaceOnUse"><path d="M0 9L9 0" stroke="#adbfce" stroke-width="1"/></pattern></defs>
+<rect x="0" y="0" width="320" height="450" rx="0" fill="#ffffff"/>
+<rect x="15" y="14" width="30" height="30" rx="8" fill="#192635"/>
+<text x="30" y="36" text-anchor="middle" font-size="20" font-weight="700" fill="white">А</text>
+<text x="55" y="36" text-anchor="start" font-size="21" font-weight="700" fill="#192635">Выступ</text>
+<rect x="228" y="54" width="76" height="62" rx="7" fill="#e5eaf0"/>
+<path fill="#192635" d="M248 62h10v19h16V62h10v46h-10V89h-16v19h-10Z"/>
+<path d="M237 71H269" fill="none" stroke="white" stroke-width="5" />
+<path d="M237 71H269" fill="none" stroke="#ec521f" stroke-width="2.4" />
+<path d="M237 66v10M269 66v10" fill="none" stroke="#ec521f" stroke-width="2.4" />
+<text x="16" y="77" text-anchor="start" font-size="15" font-weight="700" fill="#192635">Вид сверху</text>
+<text x="16" y="99" text-anchor="start" font-size="14" font-weight="400" fill="#43556a">Разрез левой стойки</text>
+<path d="M181 94h17l23-23h13" fill="none" stroke="#ec521f" stroke-width="1.3" />
+<path d="M16 126H304" fill="none" stroke="#d9e0e7" stroke-width="1" />
+<path d="M24 216H120V158H200V216H296V306H24Z" fill="#d7e0e9"/>
+<path d="M24 216H120V158H200V216H296V306H24Z" fill="url(#i01apat)" stroke="#43556a" stroke-width="1.2"/>
+<path fill="#ec521f" fill-rule="evenodd" d="M24 210H114V152H206V210H296V306H24Z M24 216H120V158H200V216H296V306H24Z"/>
+<path d="M7 210H24M296 210H313" fill="none" stroke="#192635" stroke-width="1.4" />
+<text x="14" y="167" text-anchor="start" font-size="14" font-weight="600" fill="#192635">Лицевая</text>
+<text x="14" y="184" text-anchor="start" font-size="14" font-weight="600" fill="#192635">поверхность</text>
+<path d="M39 190V206" fill="none" stroke="#43556a" stroke-width="1.3" />
+<circle cx="39" cy="210" r="2.6" stroke="white" fill="#192635"/>
+<text x="218" y="160" text-anchor="start" font-size="14" font-weight="600" fill="#192635">Вершина</text>
+<path d="M212 155H171" fill="none" stroke="#43556a" stroke-width="1.3" />
+<circle cx="171" cy="155" r="2.6" stroke="white" fill="#192635"/>
+<text x="160" y="333" text-anchor="middle" font-size="14" font-weight="600" fill="#192635">Краска на боковых стенках</text>
+<path d="M84 315V238L117 186" fill="none" stroke="#43556a" stroke-width="1.3" />
+<circle cx="117" cy="186" r="2.6" stroke="white" fill="#192635"/>
+<path d="M236 315V238L203 186" fill="none" stroke="#43556a" stroke-width="1.3" />
+<circle cx="203" cy="186" r="2.6" stroke="white" fill="#192635"/>
+<path d="M16 350H304" fill="none" stroke="#d9e0e7" stroke-width="1" />
+<rect x="16" y="366" width="16" height="14" rx="0" fill="#d7e0e9"/>
+<rect x="16" y="366" width="16" height="14" rx="0" fill="url(#i01apat)"/>
+<text x="39" y="378" text-anchor="start" font-size="14" font-weight="400" fill="#192635">Основа</text>
+<rect x="111" y="366" width="16" height="14" rx="0" fill="#ec521f"/>
+<text x="134" y="378" text-anchor="start" font-size="14" font-weight="400" fill="#192635">Краска</text>
+<text x="16" y="409" text-anchor="start" font-size="14" font-weight="400" fill="#43556a">Схема. Слои условно увеличены.</text>
+<text x="16" y="429" text-anchor="start" font-size="14" font-weight="400" fill="#43556a">Без экспериментальных данных.</text>
+</svg>
