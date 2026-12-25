@@ -4,7 +4,24 @@ function sketch(i){
  function dot(x,y,r,c){return '<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'"/>'}
  const repeat=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('')
  let s='',desc=''
- if([0,3,27,34].includes(i)){
+ if([11,28,0].includes(i)){
+  const w=document.createElement('div');w.className='interactive'
+  const rgb=i===11,gray=i===28
+  w.innerHTML='<b>'+(rgb?'Сложение каналов и обычный слой':gray?'Одинаковый серый':'Как меняется доминанта')+'</b><div style="display:flex;height:150px;margin:12px 0;border-radius:12px;overflow:hidden"></div><label>'+(rgb?'Вклад красного':gray?'Разница фонов':'Размер акцента')+'<input type="range" min="0" max="100" value="65"></label><div role="status"></div>'
+  const field=w.querySelector('div'),input=w.querySelector('input')
+  w.oninput=()=>{
+   const v=+input.value,t=Math.round(v*2.55)
+   field.replaceChildren()
+   for(let j=0;j<(rgb||gray?2:6);j++){
+    const block=document.createElement('div');block.style.cssText='display:grid;place-items:center;flex:1;min-width:0'
+    block.style.background=rgb?'rgb('+t+','+(j?255-t:255)+',0)':gray?'hsl(0 0% '+(50+(j?1:-1)*v*.5)+'%)':'#ede7dd'
+    if(!rgb){const disk=document.createElement('span');disk.style.cssText='width:'+(gray?36:j===2?15+.8*v:43)+'%;max-width:85px;aspect-ratio:1;border-radius:50%;background:'+(gray?'#888':j===2?'#cf4819':'#4a5457');block.append(disk)}
+    field.append(block)
+   }
+   w.querySelector('[role=status]').textContent=rgb?'Слева сумма кодов RGB ('+t+', 255, 0). Справа красный слой на зелёном ('+t+', '+(255-t)+', 0).':gray?'Оба круга имеют цвет #888888. Сведите разницу фонов к нулю.':'Уменьшите оранжевый круг. В какой момент размер соседних кругов перевесит цветовой акцент?'
+  };w.oninput();h.before(w);return
+ }
+ if([3,27,34].includes(i)){
   s=repeat(8,j=>dot(60+j*84,116, j===2?50:20, j===2?'#d94416':'#525959'))
   desc='Какое пятно первым притягивает взгляд? Сравните размер, цвет и расстояние между элементами.'
  }else if([28,8,7,10,9,11].includes(i)){
