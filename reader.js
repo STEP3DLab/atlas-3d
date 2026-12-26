@@ -42,7 +42,7 @@ function shelf(){
  $('#outline').innerHTML=groupsArt.map(([title,pic,keys],i)=>{
  const entries=keys.filter(k=>(!only||pins.has(k))&&norm05(title+' '+info[k].join(' ')+' '+(k==='letter'?page.textContent:stories[k].replace(/<[^>]*>/g,' '))).includes(q))
  if(!entries.length)return ''
- return '<details '+(q||only||opened===i?'open':'')+' data-i="'+i+'"><summary><img alt="" src="'+pic+'.webp"><div><small>Тема '+String(i+1).padStart(2,'0')+' · '+keys.filter(k=>done.has(k)).length+' из '+keys.length+'</small>'+title+'</div></summary>'+entries.map(k=>'<a href="'+pathArt(k)+'"><span>'+info[k][0]+'</span>'+info[k][2]+(done.has(k)?' ✓':'')+'</a>').join('')+'</details>'
+ return '<details '+(q||only||opened===i?'open':'')+' data-i="'+i+'"><summary><img alt="" src="plate'+[0,24,4,7,12,16,23,39,35][i]+'.webp"><div><small>Тема '+String(i+1).padStart(2,'0')+' · '+keys.filter(k=>done.has(k)).length+' из '+keys.length+'</small>'+title+'</div></summary>'+entries.map(k=>'<a href="'+pathArt(k)+'"><span>'+info[k][0]+'</span>'+info[k][2]+(done.has(k)?' ✓':'')+'</a>').join('')+'</details>'
  }).join('')||'<p>'+(only&&!pins.size?'Откройте урок и нажмите «В избранное». Закладки хранятся в этом браузере.':'Совпадений нет. Измените запрос или отключите фильтр.')+'</p>'
  $('#outline').querySelectorAll('details').forEach(d=>d.ontoggle=()=>{if(d.open)opened=+d.dataset.i})
  $('#resume').hidden=!ordered.includes(recent)
@@ -87,6 +87,7 @@ function widget(k){
  $('#copy h2').before(w);w.oninput()
 }
 function openRead(){
+ document.getElementById('zoomArt')?.close()
  const k=location.hash.slice(6),yes=location.hash.startsWith('#read-')&&Object.hasOwn(stories,k)
  const prev=!$('#read').hidden
  $('#read').hidden=!yes;$('#progress').hidden=!yes
@@ -98,8 +99,8 @@ function openRead(){
  $('#copy').innerHTML=stories[k]
  if(k==='light')mountLight($('#lab'))
  else if(k==='photo')photoLab($('#photolab'))
- else if(k.startsWith('art'))sketch(+k.slice(3))
- else $('#copy p').insertAdjacentHTML('afterend','<figure class="illustration"><img src="'+covers[k]+'" alt="'+alt+'"><figcaption>'+alt+' · Учебная визуализация «Атласа 3D»</figcaption></figure>')
+ else if(k.startsWith('art')){const i=+k.slice(3);if([0,5,11,12,24,25,28,30,31].includes(i))sketch(i);showPlate(i)}
+ else showPlate({air:36,color:37,surface:38,design:39}[k])
  widget(k);pin(k,$('#pin'))
  remember(k);let next=ordered[(ordered.indexOf(k)+1)%ordered.length];$('#next').href=next==='letter'?'#lesson-letter':'#read-'+next;$('#next').textContent='Дальше · '+info[next][2]+' →'
  $('#read h1').focus({preventScroll:true});scrollTo(0,0);$('#progress').style.width='0%'

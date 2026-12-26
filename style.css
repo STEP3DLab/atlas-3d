@@ -138,3 +138,25 @@ details a{text-decoration:underline;text-underline-offset:4px}
 #copy .done{font-family:Arial;display:block}
 #books .intro{font-size:17px}
 @media(max-width:770px){#outline{grid-template-columns:1fr}#outline summary{padding:10px;gap:10px}#outline summary img{width:52px;height:58px}#outline summary small{font-size:10px}#outline a{padding:12px;gap:10px;font-size:16px}.hero .more{display:inline-block;margin:12px 0 0 10px}}
+#copy .artPlate{width:100%;margin:1em auto 1.4em;max-width:705px;text-align:left}
+.viewArt{position:relative;display:block;width:100%;overflow:hidden;border-radius:16px;cursor:zoom-in}
+.viewArt img{display:block;width:100%;height:auto;aspect-ratio:1.51;object-fit:cover}
+.viewArt span{position:absolute;bottom:12px;right:12px;background:#fff;color:#252525;border-radius:50%;width:40px;height:40px;font:26px/40px Arial;text-align:center}
+.monoArt{filter:grayscale(1)}
+.artPlate figcaption{display:block;color:#434441;text-align:left;font:16px/1.45 Arial;margin-top:12px}
+.plateBar{display:flex;justify-content:space-between;align-items:center;margin-top:8px;gap:6px;flex-wrap:wrap}
+.plateBar span{font-size:13px;color:#66665f}
+.plateBar button{font-size:14px;border:1px solid #adada7;padding:9px 14px;border-radius:24px}
+.plateBar button[aria-pressed=true]{background:#222;color:white}
+#zoomArt{padding:0 0 8px;width:min(96vw,1050px);max-width:98vw;overscroll-behavior:contain}
+#zoomArt::backdrop{background:#161310df}
+#zoomArt>div{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:8px 14px;position:sticky;top:0;background:white;z-index:2;left:0}
+#zoomArt button{font:30px/42px Arial;min-width:42px}
+#zoomArt img{display:block;width:100%;max-height:70vh;object-fit:contain;cursor:zoom-in}
+#zoomArt img.magnify{width:165%;max-width:none;max-height:none;cursor:zoom-out}
+#zoomArt p{padding:0 16px}
+#copy table.guideGrid{border-collapse:collapse;table-layout:fixed;width:100%;font:16px/1.45 Arial;background:#fff}
+.guideGrid caption{text-align:left;padding:14px 0;font:bold 20px/1.15 Arial;letter-spacing:-.03em}
+.guideGrid td,.guideGrid th{text-align:left;padding:13px;border-bottom:1px solid #dddcd6;vertical-align:top}
+.guideGrid th{width:30%;color:#933113}
+@media(max-width:550px){.guideGrid td,.guideGrid th{padding:10px 8px}.guideGrid th{width:34%}#copy table.guideGrid{font-size:15px}.artPlate figcaption{font-size:15px}.viewArt{border-radius:11px}}
